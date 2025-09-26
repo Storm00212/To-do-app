@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>TODO</h1>
+      <button id="theme-toggle">☀️</button>
+    </header>
+
+    <section class="todo-input">
+      <input type="text" id="new-todo" placeholder="Create a new todo...">
+    </section>
+
+    <section class="todo-container">
+      <ul id="todo-list"></ul>
+
+      <footer class="todo-footer">
+        <span id="items-left">0 items left</span>
+        <div class="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="active">Active</button>
+          <button class="filter" data-filter="completed">Completed</button>
+        </div>
+        <button id="clear-completed">Clear Completed</button>
+      </footer>
+    </section>
+
+    <p class="drag-info">Drag and drop to reorder list</p>
+  </main>
+</body>
+</html>

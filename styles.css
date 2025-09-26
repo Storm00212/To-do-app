@@ -1,0 +1,118 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #2b2d42, #8d2de2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 50px;
+  color: white;
+}
+
+.app {
+  width: 100%;
+  max-width: 500px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  letter-spacing: 8px;
+  font-size: 2rem;
+}
+
+.header button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.todo-input input {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #1a1a2e;
+  color: white;
+}
+
+.todo-container {
+  margin-top: 20px;
+  background: #1a1a2e;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+#todo-list {
+  list-style: none;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+#todo-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 15px;
+  border-bottom: 1px solid #333;
+}
+
+#todo-list li.completed .text {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.todo-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+}
+
+.filters button {
+  background: none;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+}
+
+.filters .active {
+  color: #3f9efc;
+  font-weight: bold;
+}
+
+#clear-completed {
+  background: none;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+}
+
+.drag-info {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 0.85rem;
+  color: #aaa;
+}
